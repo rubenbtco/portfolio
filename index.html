@@ -1204,7 +1204,7 @@
             <div class="section-title reveal">
                 <span class="section-kicker">04 — Veille technologique</span>
                 <h2>Veille <span>Domotique</span></h2>
-                <p class="section-sub">Deux à trois articles par semaine sur la maison connectée : protocoles, Home Assistant, énergie, sécurité et IA. Mis à jour le 18/11/2026.</p>
+                <p class="section-sub">Deux à trois articles par semaine sur la maison connectée : protocoles, Home Assistant, énergie, sécurité et IA. Mis à jour le 11/12/2026.</p>
             </div>
 
             <div class="row g-4 mb-5">
@@ -1340,11 +1340,184 @@
             <!-- Frise chronologique : le plus récent en haut -->
             <div class="veille-timeline" id="veilleTimeline">
 
-                <!-- NOVEMBRE 2026 -->
-                <div class="vt-month"><span>Novembre 2026</span></div>
+                <!-- DÉCEMBRE 2026 -->
+                <div class="vt-month"><span>Décembre 2026</span></div>
+                <article class="veille-item" data-cat="ha protocoles" data-theme="ha">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>10</strong><span>déc. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-house-signal"></i>Écosystèmes</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="3" title="Impact fort"><i></i><i></i><i></i>Fort</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.maison-et-domotique.com/176663-samsung-smartthings-home-assistant-abonnement-payant/" target="_blank" rel="noopener">Samsung fait payer SmartThings dans Home Assistant : la fin du gratuit dès le 15 décembre</a></h4>
+                        <p class="vt-summary">À partir du 15 décembre, l'accès à l'API SmartThings depuis Home Assistant devient payant : 4,99 € par mois pour 100 000 appels et dix installations. Home Assistant 2026.12 intègre déjà la nouvelle intégration, et sans abonnement les appareils Samsung ne remonteront plus d'informations.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> C'est l'exemple type de la dépendance au cloud : le matériel est acheté, mais le fabricant change les règles après coup. Avant d'acheter un appareil, je regarde maintenant s'il fonctionne en local.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">M</span>Maison &amp; Domotique</span>
+                            <a class="vt-link" href="https://www.maison-et-domotique.com/176663-samsung-smartthings-home-assistant-abonnement-payant/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
                 <article class="veille-item is-featured" data-cat="protocoles ha" data-theme="protocoles">
                     <div class="vt-card">
                         <div class="vt-ribbon"><i class="fas fa-star"></i> Article de la semaine</div>
+                        <div class="vt-date"><strong>8</strong><span>déc. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-tower-broadcast"></i>Protocoles &amp; Réseau</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="3" title="Impact fort"><i></i><i></i><i></i>Fort</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.domo-blog.fr/home-assistant-mqtt-5-obligatoire-2027-1/" target="_blank" rel="noopener">MQTT 5 va devenir obligatoire dans Home Assistant 2027.1 : La checklist de décembre pour être prêt</a></h4>
+                        <p class="vt-summary">Avec Home Assistant 2027.1, prévu le 6 janvier, l'intégration MQTT ne parlera plus qu'en MQTT 5 avec le broker. Un broker limité à MQTT 3.1 ou 3.1.1 coupera Zigbee2MQTT, Tasmota ou Frigate. Seul le broker est concerné : les autres clients peuvent rester en 3.1.1, et l'app Mosquitto à jour gère déjà MQTT 5.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> Le message clé est de vérifier avant la mise à jour : si la réparation « protocol_5_migration » apparaît encore, il faut mettre à jour le broker. C'est un bon rappel de lire les notes de version avant de cliquer.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">D</span>Domo-Blog</span>
+                            <a class="vt-link" href="https://www.domo-blog.fr/home-assistant-mqtt-5-obligatoire-2027-1/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="ia ha" data-theme="ia">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>8</strong><span>déc. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-brain"></i>Intelligence artificielle</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="2" title="Impact moyen"><i></i><i></i><i></i>Moyen</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.maison-et-domotique.com/174645-piloter-home-assistant-avec-claude-facilement/" target="_blank" rel="noopener">Tableaux de bord, pannes résolues, alertes : ce que Claude a vraiment changé dans mon Home Assistant</a></h4>
+                        <p class="vt-summary">Retour d'expérience sur une IA reliée à Home Assistant par le protocole MCP. Elle crée des automatisations et des tableaux de bord, lit les journaux pour dépanner et vérifie les notes de version. L'article compare le serveur MCP officiel, enrichi en 2026.11, et le projet communautaire HA-MCP, plus complet.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> L'outil est très pratique pour dépanner, mais il donne à un service externe un accès administrateur à la maison, joignable depuis Internet. Je commencerais par le mode lecture seule et une sauvegarde à jour.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">M</span>Maison &amp; Domotique</span>
+                            <a class="vt-link" href="https://www.maison-et-domotique.com/174645-piloter-home-assistant-avec-claude-facilement/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="energie protocoles materiel" data-theme="energie">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>7</strong><span>déc. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-bolt"></i>Énergie</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="2" title="Impact moyen"><i></i><i></i><i></i>Moyen</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.domo-blog.fr/test-du-pack-lixee-box-lora-la-solution-definitive-pour-les-compteurs-linky-eloignes-de-la-maison/" target="_blank" rel="noopener">Test du Pack LiXee-Box LoRa : La solution définitive pour les compteurs Linky éloignés de la maison</a></h4>
+                        <p class="vt-summary">Test du Pack LiXee-Box, qui lit la TIC d'un compteur Linky situé à 50 mètres de la maison grâce au LoRa en 2,4 GHz, là où le Zigbee plafonne vers 15 à 25 mètres. La box sert aussi de passerelle Zigbee 3.0 pour ajouter des prises de sous-comptage, et tout fonctionne sans cloud.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> Le choix du protocole dépend de la distance : Zigbee pour le maillage intérieur, LoRa pour la portée. Le LoRa 2,4 GHz évite aussi la limite de temps d'émission de 1 % imposée en 868 MHz.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">D</span>Domo-Blog</span>
+                            <a class="vt-link" href="https://www.domo-blog.fr/test-du-pack-lixee-box-lora-la-solution-definitive-pour-les-compteurs-linky-eloignes-de-la-maison/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="ha" data-theme="ha">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>4</strong><span>déc. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-house-signal"></i>Logiciel open source</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="2" title="Impact moyen"><i></i><i></i><i></i>Moyen</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.domo-blog.fr/home-assistant-installer-nouvelle-application-nabu-casa/" target="_blank" rel="noopener">Home Assistant Installer : Nabu Casa lance l’application ultime pour installer sa domotique sans prise de tête</a></h4>
+                        <p class="vt-summary">Nabu Casa publie en bêta Home Assistant Installer, une application open source pour Windows, macOS et Linux. Elle demande seulement sur quel matériel installer (Raspberry Pi, mini PC, Proxmox…) et prépare tout. L'image contient Home Assistant déjà installé, ce qui supprime l'attente du premier démarrage.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> L'installation était le premier obstacle pour un débutant. Le fait que l'outil ne collecte aucune donnée reste cohérent avec la philosophie locale du projet.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">D</span>Domo-Blog</span>
+                            <a class="vt-link" href="https://www.domo-blog.fr/home-assistant-installer-nouvelle-application-nabu-casa/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="energie" data-theme="energie">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>2</strong><span>déc. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-bolt"></i>Énergie</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="3" title="Impact fort"><i></i><i></i><i></i>Fort</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.maison-et-domotique.com/176522-photovoltaique-etat-renie-contrats-20-ans/" target="_blank" rel="noopener">Photovoltaïque : l’État renie sa parole sur 20 ans, ce que l’amendement II-1168 va vous coûter</a></h4>
+                        <p class="vt-summary">L'amendement II-1168, déposé au Sénat le 26 novembre, prévoit de résilier en 2027 les contrats d'achat solaire signés sous les tarifs de 2006 et 2010 (S06 et S10). Le kWh serait racheté au maximum 0,10 € au lieu d'environ 0,62 €. Le gouvernement invoque le coût de ces contrats et leur absence de notification à la Commission européenne.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> La rentabilité d'une installation solaire dépend aussi des décisions politiques. Le texte n'est pas encore voté, mais il montre l'intérêt de consommer sa propre production plutôt que de tout revendre.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">M</span>Maison &amp; Domotique</span>
+                            <a class="vt-link" href="https://www.maison-et-domotique.com/176522-photovoltaique-etat-renie-contrats-20-ans/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="ha" data-theme="ha">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>2</strong><span>déc. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-house-signal"></i>Logiciel open source</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="2" title="Impact moyen"><i></i><i></i><i></i>Moyen</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.maison-et-domotique.com/176577-home-assistant-2026-12/" target="_blank" rel="noopener">Tout ce qui change avec Home Assistant 2026.12, la dernière (et très copieuse) mise à jour de l’année</a></h4>
+                        <p class="vt-summary">La version 2026.12 « Under cover » refait la commande des volets, stores et portes de garage, qui sont dessinés selon leur type. Elle ajoute des déclencheurs de boutons communs à toutes les marques, une voix moins piégée par la télé et des outils pour voir ce qui ralentit le démarrage ou remplit la base de données. Home Assistant Cloud devient Home Assistant Link.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> Les outils de diagnostic sont la nouveauté la plus utile pour moi : savoir quel capteur gonfle la base de données évite de deviner quand le système ralentit.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">M</span>Maison &amp; Domotique</span>
+                            <a class="vt-link" href="https://www.maison-et-domotique.com/176577-home-assistant-2026-12/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- NOVEMBRE 2026 -->
+                <div class="vt-month"><span>Novembre 2026</span></div>
+                <article class="veille-item" data-cat="ha securite" data-theme="ha">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>25</strong><span>nov. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-house-signal"></i>Infrastructure</span>
+                            <span class="vt-type"><i class="fas fa-podcast"></i>Podcast</span>
+                            <span class="vt-impact" data-level="2" title="Impact moyen"><i></i><i></i><i></i>Moyen</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.domo-blog.fr/5-minutes-domo-domotique-sans-cloud-airzone-smartthings-netatmo/" target="_blank" rel="noopener">5 Minutes Domo : la domotique sans cloud, votre assurance contre les marques qui lâchent !</a></h4>
+                        <p class="vt-summary">Épisode de 5 Minutes Domo sur trois annonces de l'automne : Airzone passe une fonction gratuite en abonnement, Samsung fait payer son API SmartThings et Netatmo réduit ses quotas d'appels. Pour chacun, l'épisode propose une solution locale avec Home Assistant.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> Le test proposé est simple : l'appareil fonctionne-t-il encore si je débranche la box Internet ? Zigbee, Z-Wave, Matter et ESPHome le passent.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">D</span>Domo-Blog</span>
+                            <a class="vt-link" href="https://www.domo-blog.fr/5-minutes-domo-domotique-sans-cloud-airzone-smartthings-netatmo/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="energie ha" data-theme="energie">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>23</strong><span>nov. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-bolt"></i>Énergie</span>
+                            <span class="vt-type"><i class="far fa-newspaper"></i>Article</span>
+                            <span class="vt-impact" data-level="2" title="Impact moyen"><i></i><i></i><i></i>Moyen</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.domo-blog.fr/domotique-et-economies-maitrisez-enfin-votre-consommation-avec-home-assistant-et-son-tdb-energie/" target="_blank" rel="noopener">Domotique et économies : Maîtrisez enfin votre consommation avec Home Assistant et son TDB Energie</a></h4>
+                        <p class="vt-summary">Guide de configuration du tableau de bord Énergie de Home Assistant en plusieurs niveaux : la téléinformation du Linky pour la consommation globale, des modules sur rail DIN pour les grands postes, puis des prises connectées pour un appareil précis.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> Un tableau de bord n'est utile que si les mesures sont bien en place. Mesurer par niveaux permet de passer de la facture globale à l'appareil qui consomme trop.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">D</span>Domo-Blog</span>
+                            <a class="vt-link" href="https://www.domo-blog.fr/domotique-et-economies-maitrisez-enfin-votre-consommation-avec-home-assistant-et-son-tdb-energie/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="ha securite" data-theme="ha">
+                    <div class="vt-card">
+                        <div class="vt-date"><strong>20</strong><span>nov. 2026</span></div>
+                        <div class="vt-meta">
+                            <span class="vt-cat"><i class="fas fa-house-signal"></i>Infrastructure</span>
+                            <span class="vt-type"><i class="fas fa-podcast"></i>Podcast</span>
+                            <span class="vt-impact" data-level="2" title="Impact moyen"><i></i><i></i><i></i>Moyen</span>
+                        </div>
+                        <h4 class="vt-title"><a href="https://www.domo-blog.fr/5-minutes-domo-la-haute-disponibilite-rend-votre-home-assistant-increvable/" target="_blank" rel="noopener">5 Minutes Domo : La haute disponibilité rend votre Home Assistant increvable !</a></h4>
+                        <p class="vt-summary">Épisode de 5 Minutes Domo sur la haute disponibilité : supprimer le point unique de défaillance (SPOF) avec un cluster Proxmox de trois votes pour garder le quorum. Il rappelle qu'un dongle Zigbee en USB reste un SPOF et conseille un coordinateur Ethernet.</p>
+                        <div class="vt-analysis"><i class="fas fa-lightbulb"></i><p><strong>Mon analyse :</strong> On retrouve des notions vues en cours de réseau et de système (SPOF, quorum, redondance) appliquées à la maison : dès que le chauffage ou l'alarme en dépendent, la disponibilité compte.</p></div>
+                        <div class="vt-footer">
+                            <span class="vt-source"><span class="vt-source-logo">D</span>Domo-Blog</span>
+                            <a class="vt-link" href="https://www.domo-blog.fr/5-minutes-domo-la-haute-disponibilite-rend-votre-home-assistant-increvable/" target="_blank" rel="noopener">Lire l'article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+                <article class="veille-item" data-cat="protocoles ha" data-theme="protocoles">
+                    <div class="vt-card">
                         <div class="vt-date"><strong>18</strong><span>nov. 2026</span></div>
                         <div class="vt-meta">
                             <span class="vt-cat"><i class="fas fa-tower-broadcast"></i>Standard IoT</span>
